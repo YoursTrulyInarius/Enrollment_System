@@ -63,10 +63,5 @@ The system emphasizes a **premium, clean, and boxy aesthetic**, ensuring clarity
 | :--- | :--- | :--- | :--- |
 | **Admin** | `admin` | `admin@wphii.edu.ph` | `admin123` |
 
-## 📐 Design Principles
-- **Strict 3-Color Palette**: Emerald Green, Charcoal, and Pure White.
-- **Box-Clean Layout**: Unified container components for consistent spacing.
-- **Single Logo Policy**: Streamlined branding focused on the navigation header.
-
 ---
 &copy; 2026 West Prime Horizon Institute Inc. | *Excellence Beyond Frontiers*
